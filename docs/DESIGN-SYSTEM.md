@@ -1,6 +1,6 @@
 # Design System — Mini CRM
 
-> **Nome do sistema:** *Agentes e Sistemas com IA*
+> **Nome do sistema:** *CPDF Agenda*
 > **Versão:** 2.0 · 22/08/2026
 > **Implementação de referência:** [`public/styles.css`](../public/styles.css)
 
